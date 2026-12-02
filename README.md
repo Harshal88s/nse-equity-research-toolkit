@@ -90,7 +90,7 @@ A flag is a reason to read the notes to accounts, not a conclusion.
 ## Installation
 
 ```bash
-git clone -b nse-equity-research-toolkit https://github.com/Harshal88s/Portfolio-Optimizer.git nse-equity-research-toolkit
+git clone https://github.com/Harshal88s/nse-equity-research-toolkit.git
 cd nse-equity-research-toolkit
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
